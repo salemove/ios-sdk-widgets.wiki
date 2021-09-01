@@ -3,6 +3,6 @@
 - [Home](Home)
 
 **Customization**
-cat replace.txt
+$(cat replace.txt)
 
 **Embedding in your own app**
