@@ -5,7 +5,7 @@
 
 **Customization**
 - [Getting Started](Getting-started)
-- [Build time customization](Customization-at-build-time)
+- [Build time customization](test-1)
 - [Runtime customization](Customization-at-runtime)
 - [Creating a UiTheme](Creating-a-UiTheme)
 
