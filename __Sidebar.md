@@ -2,7 +2,7 @@
 
 - [Glia Widgets SDK](home)  
 
-** Customization
+** Customization **
 - [Test page 2](test2)  
 - [Test page 1](test)  
 
