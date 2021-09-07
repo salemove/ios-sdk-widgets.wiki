@@ -1,13 +1,11 @@
 ### Widgets SDK
 
-- [Home](Home)
-- [Concepts](Concepts)
+- [Glia Widgets SDK](home)  
 
-**Customization**
-- [Getting Started](Getting-started)
-- [Build time customization](test2)
-- [Runtime customization](Customization-at-runtime)
-- [Creating a UiTheme](Creating-a-UiTheme)
+** Customization
+- [Test page 2](test2)  
+- [Test page 1](test)  
 
-**Embedding in your own app**
-- [Embedding the ChatView](Embedding-the-Chat-view)
+** Tests
+- [Test page 3](test3)  
+
