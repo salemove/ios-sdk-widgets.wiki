@@ -1,11 +1,8 @@
 ### Widgets SDK
 
-- [Glia Widgets SDK](home)  
+- [Glia Widgets SDK](home)
+- [Getting started](getting-started)
 
 **Customization**
-- [Test page 2](test2)  
-- [Test page 1](test)  
-
-**Tests**
-- [Test page 3](test3)  
+- [Creating a Theme](creating-a-theme)
 
