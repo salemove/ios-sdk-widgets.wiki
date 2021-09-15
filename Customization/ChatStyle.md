@@ -29,5 +29,5 @@ let chatStyle = ChatStyle(
 Below is a visual representation of some of the customization properties of the GliaWidgets chat.
 
 <p align="center">
-  <img width="500" src="/images/chat_customization.png">
+  <img width="500" src="./images/chat_customization.png">
 </p>
