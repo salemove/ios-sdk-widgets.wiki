@@ -33,5 +33,5 @@ let callStyle = CallStyle(
 The general default look of the audio call view:
 
 <p align="center">
-  <img width="500" src="./images/call_general_view.png">
+  <img width="500" src="./images/call_general_look.png">
 </p>
